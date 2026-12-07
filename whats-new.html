@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>What's new — Daily Funds</title>
+  <meta name="description" content="Everything that arrived in Daily Funds since the start of the year: cloud sync, shared budgets, AI input, widgets, transfers and a redesigned interface." />
+  <link rel="alternate" hreflang="en" href="https://aldanchenko.github.io/daily-funds-app/whats-new.html" />
+  <link rel="alternate" hreflang="ru" href="https://aldanchenko.github.io/daily-funds-app/ru/whats-new.html" />
+  <link rel="alternate" hreflang="uk" href="https://aldanchenko.github.io/daily-funds-app/uk/whats-new.html" />
+  <link rel="alternate" hreflang="x-default" href="https://aldanchenko.github.io/daily-funds-app/whats-new.html" />
+  <style>
+    :root { --primary: #3D5A80; --text: #1C1C1E; --muted: #6B7280; --border: #E5E7EB; --card: #F4F4F0; --surface: #FFFFFF; --badge-bg: #EEF2F7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #F2F3F5; --muted: #9CA3AF; --border: #2A2B35; --card: #22232A; --surface: #1A1B20; --badge-bg: #1E2840; }
+      body { background: #0F1014; }
+    }
+    body {
+      margin: 0;
+      font: 16px/1.7 ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+    .back { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-size: 14px; font-weight: 600; text-decoration: none; margin-bottom: 32px; }
+    .back:hover { text-decoration: underline; }
+    h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+    h2 { font-size: 20px; font-weight: 700; margin: 34px 0 10px; border-top: 1px solid var(--border); padding-top: 26px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    p { color: var(--muted); margin-bottom: 12px; }
+    ul { color: var(--muted); padding-left: 22px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); }
+    strong { color: var(--text); }
+    .badge {
+      font-size: 12px; font-weight: 700; letter-spacing: .02em;
+      background: var(--badge-bg); color: var(--primary);
+      border: 1px solid color-mix(in srgb, var(--primary) 25%, transparent);
+      border-radius: 999px; padding: 2px 10px;
+    }
+    .lede { font-size: 17px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; flex-wrap: wrap; margin-bottom: 32px; }
+    .topbar .back { margin-bottom: 0; }
+    .lang { display: flex; gap: 2px; font-size: 13px; font-weight: 600; }
+    .lang a { color: var(--muted); text-decoration: none; padding: 4px 9px; border-radius: 8px; }
+    .lang a:hover { color: var(--text); background: var(--card); }
+    .lang a[aria-current="page"] { color: var(--text); background: var(--card); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back" href="index.html">← Back to Daily Funds</a>
+    <nav class="lang" aria-label="Language"><a href="whats-new.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a><a href="ru/whats-new.html" hreflang="ru" lang="ru" title="Русский">RU</a><a href="uk/whats-new.html" hreflang="uk" lang="uk" title="Українська">UA</a></nav>
+  </div>
+
+  <h1>What's new</h1>
+  <p class="meta">Updated December 3, 2026</p>
+
+  <p class="lede">If you have been using Daily Funds since the start of the year, this update is a big one. The app kept its quiet, offline heart — everything you already do still works without an account — and grew a set of things around it: your data on more than one device, budgets shared with family, and three ways to add a transaction without filling in a form.</p>
+
+  <h2>Cloud sync <span class="badge">Premium</span></h2>
+  <p>Your budgets can now be backed up and opened on your other devices. Sign in with Apple, Google or an email address, turn sync on, and the same numbers follow you from phone to tablet. Turn it off and the app goes back to keeping everything on the device, exactly as before.</p>
+
+  <h2>Shared budgets <span class="badge">Free to join</span></h2>
+  <p>Run a household budget together. Send someone an invitation code, and you both see the same accounts, categories and transactions, with each entry showing who added it.</p>
+  <ul>
+    <li>An invitation code works once and expires after a day, a week or a month.</li>
+    <li>You choose what an invitation grants: editing, or view-only for someone who should see the numbers without changing them. Leaving or being removed ends access immediately.</li>
+    <li>The owner's subscription covers the whole budget — collaborators do not need to buy anything.</li>
+    <li>Your personal budgets stay personal; nothing is shared unless you share it.</li>
+  </ul>
+
+  <h2>Add transactions by voice, photo or plain text <span class="badge">Premium</span></h2>
+  <p>Three shortcuts around the form:</p>
+  <ul>
+    <li><strong>Voice</strong> — say "twelve euros for coffee" and the fields fill themselves. Speech is turned into text by your phone's own speech recognition.</li>
+    <li><strong>Receipt photo</strong> — photograph a receipt and the app pulls out the items, including several transactions from one slip.</li>
+    <li><strong>Free text</strong> — type the way you think, and the app works out the amount, the date and the category.</li>
+  </ul>
+  <p>Always worth a glance before saving: parsing is a good guess, not a certainty.</p>
+
+  <h2>Home screen widgets</h2>
+  <p>Balance at a glance on iOS and Android, with quick actions to add a transaction without opening the app first.</p>
+
+  <h2>Transfers between accounts</h2>
+  <p>Moving money from card to cash is no longer two awkward entries: there is a proper transfer type, including transfers between accounts in different currencies. The transaction form also gained a calculator for inline arithmetic and quick amount suggestions.</p>
+
+  <h2>Several budgets at once</h2>
+  <p>Keep the household budget, the personal one and the one for a trip side by side, and switch between them from the budget picker.</p>
+
+  <h2>A redesigned interface</h2>
+  <p>New visual language throughout — softer shapes, layered surfaces, smoother sheets and transitions — plus a multi-mode add button, swipe navigation between accounts, haptic feedback, undo for accidental deletions, and pull-to-refresh with a sync status right in the header.</p>
+
+  <h2>Your account, under your control</h2>
+  <p>Sign in three ways: Apple, Google, or an email address with a verified password. And leave whenever you want: account deletion lives in Settings and erases your profile, your budgets and everything in them, in one go. See <a href="delete-account.html">how deletion works</a>.</p>
+
+  <h2>Quieter work under the hood</h2>
+  <p>Requests to our servers are verified as coming from a genuine copy of the app, crash reporting helps us find breakages faster, server-side rules protect shared data, and sync was hardened against the ways it used to lose an edit made at the wrong moment.</p>
+
+  <p>Questions about any of it: <a href="support.html">support</a> or <a href="mailto:dailyfunds.app@gmail.com">dailyfunds.app@gmail.com</a>.</p>
+</div>
+</body>
+</html>

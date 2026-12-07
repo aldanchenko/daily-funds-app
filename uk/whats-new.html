@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Що нового — Daily Funds</title>
+  <meta name="description" content="Усе, що з’явилося в Daily Funds від початку року: синхронізація, спільні бюджети, ШІ-введення, віджети, перекази між рахунками і новий інтерфейс." />
+  <link rel="alternate" hreflang="en" href="https://aldanchenko.github.io/daily-funds-app/whats-new.html" />
+  <link rel="alternate" hreflang="ru" href="https://aldanchenko.github.io/daily-funds-app/ru/whats-new.html" />
+  <link rel="alternate" hreflang="uk" href="https://aldanchenko.github.io/daily-funds-app/uk/whats-new.html" />
+  <link rel="alternate" hreflang="x-default" href="https://aldanchenko.github.io/daily-funds-app/whats-new.html" />
+  <style>
+    :root { --primary: #3D5A80; --text: #1C1C1E; --muted: #6B7280; --border: #E5E7EB; --card: #F4F4F0; --surface: #FFFFFF; --badge-bg: #EEF2F7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #F2F3F5; --muted: #9CA3AF; --border: #2A2B35; --card: #22232A; --surface: #1A1B20; --badge-bg: #1E2840; }
+      body { background: #0F1014; }
+    }
+    body {
+      margin: 0;
+      font: 16px/1.7 ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+      color: var(--text);
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 40px 24px 80px; }
+    .back { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-size: 14px; font-weight: 600; text-decoration: none; margin-bottom: 32px; }
+    .back:hover { text-decoration: underline; }
+    h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+    h2 { font-size: 20px; font-weight: 700; margin: 34px 0 10px; border-top: 1px solid var(--border); padding-top: 26px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    p { color: var(--muted); margin-bottom: 12px; }
+    ul { color: var(--muted); padding-left: 22px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--primary); }
+    strong { color: var(--text); }
+    .badge {
+      font-size: 12px; font-weight: 700; letter-spacing: .02em;
+      background: var(--badge-bg); color: var(--primary);
+      border: 1px solid color-mix(in srgb, var(--primary) 25%, transparent);
+      border-radius: 999px; padding: 2px 10px;
+    }
+    .lede { font-size: 17px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; flex-wrap: wrap; margin-bottom: 32px; }
+    .topbar .back { margin-bottom: 0; }
+    .lang { display: flex; gap: 2px; font-size: 13px; font-weight: 600; }
+    .lang a { color: var(--muted); text-decoration: none; padding: 4px 9px; border-radius: 8px; }
+    .lang a:hover { color: var(--text); background: var(--card); }
+    .lang a[aria-current="page"] { color: var(--text); background: var(--card); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back" href="index.html">← На головну</a>
+    <nav class="lang" aria-label="Мова"><a href="../whats-new.html" hreflang="en" lang="en" title="English">EN</a><a href="../ru/whats-new.html" hreflang="ru" lang="ru" title="Русский">RU</a><a href="whats-new.html" hreflang="uk" lang="uk" title="Українська" aria-current="page">UA</a></nav>
+  </div>
+
+  <h1>Що нового</h1>
+  <p class="meta">Оновлено 3 грудня 2026 р.</p>
+
+  <p class="lede">Якщо ви користуєтеся Daily Funds від початку року, це велике оновлення. Застосунок лишився спокійним і офлайновим за своєю суттю — усе, що ви вже робите, як і раніше працює без акаунта, — а довкола з’явилося нове: ваші дані на кількох пристроях, бюджети, спільні з родиною, і три способи додати операцію, не заповнюючи форму.</p>
+
+  <h2>Синхронізація <span class="badge">Premium</span></h2>
+  <p>Бюджети тепер можна зберегти в хмарі й відкрити на інших пристроях. Увійдіть через Apple, Google або за адресою пошти, увімкніть синхронізацію — і ті самі цифри будуть із вами і на телефоні, і на планшеті. Вимкніть її — і застосунок знову зберігатиме все на пристрої, як раніше.</p>
+
+  <h2>Спільні бюджети <span class="badge">Участь безкоштовна</span></h2>
+  <p>Ведіть родинний бюджет разом. Надішліть людині код запрошення — і ви обоє бачите ті самі рахунки, категорії та операції, а біля кожного запису видно, хто його додав.</p>
+  <ul>
+    <li>Код запрошення спрацьовує один раз і діє день, тиждень або місяць.</li>
+    <li>Ви обираєте, що дає запрошення: редагування або лише перегляд — для того, хто має бачити цифри, але не змінювати їх. Вихід із бюджету або видалення з нього одразу закриває доступ.</li>
+    <li>Підписка власника покриває весь бюджет — учасникам нічого купувати не треба.</li>
+    <li>Особисті бюджети лишаються особистими: їх ніхто не бачить, доки ви самі не поділитеся.</li>
+  </ul>
+
+  <h2>Операції голосом, за фото або звичайним текстом <span class="badge">Premium</span></h2>
+  <p>Три способи обійтися без форми:</p>
+  <ul>
+    <li><strong>Голос</strong> — скажіть «дванадцять євро на каву», і поля заповняться самі. Мовлення на текст перетворює вбудоване розпізнавання мовлення вашого телефона.</li>
+    <li><strong>Фото чека</strong> — сфотографуйте чек, і застосунок виокремить позиції, зокрема кілька операцій з одного чека.</li>
+    <li><strong>Довільний текст</strong> — пишіть так, як думаєте, а застосунок сам визначить суму, дату й категорію.</li>
+  </ul>
+  <p>Перед збереженням завжди варто глянути на результат: розбір — це добра здогадка, а не гарантія.</p>
+
+  <h2>Віджети на початковому екрані</h2>
+  <p>Баланс одним поглядом на iOS та Android і швидкі дії, щоб додати операцію, не відкриваючи застосунок.</p>
+
+  <h2>Перекази між рахунками</h2>
+  <p>Переказати гроші з картки в готівку — більше не два незграбні записи: з’явився окремий тип «переказ», зокрема між рахунками в різних валютах. А у формі операції з’явилися калькулятор для обчислень просто в полі та швидкі підказки суми.</p>
+
+  <h2>Кілька бюджетів одночасно</h2>
+  <p>Ведіть родинний бюджет, особистий і бюджет поїздки поруч і перемикайтеся між ними у виборі бюджету.</p>
+
+  <h2>Новий інтерфейс</h2>
+  <p>Нова візуальна мова в усьому застосунку — м’які форми, багатошарові поверхні, плавні шторки й переходи, — а ще кнопка додавання з кількома режимами, перемикання між рахунками свайпом, тактильний відгук, скасування випадкового видалення і оновлення жестом униз зі статусом синхронізації просто в заголовку.</p>
+
+  <h2>Ваш акаунт під вашим контролем</h2>
+  <p>Увійти можна трьома способами: через Apple, Google або за адресою пошти й паролем із підтвердженням адреси. І піти можна будь-коли: видалення акаунта є в налаштуваннях і однією дією стирає профіль, бюджети й усе, що в них. Докладніше — <a href="delete-account.html">як працює видалення</a>.</p>
+
+  <h2>Тиха робота під капотом</h2>
+  <p>Запити до наших серверів перевіряються на те, що надійшли від справжньої копії застосунку, звіти про збої допомагають швидше знаходити поломки, серверні правила захищають спільні дані, а синхронізацію зміцнено проти випадків, коли раніше губилася правка, зроблена в невдалий момент.</p>
+
+  <p>Питання щодо будь-чого: <a href="support.html">підтримка</a> або <a href="mailto:dailyfunds.app@gmail.com">dailyfunds.app@gmail.com</a>.</p>
+</div>
+</body>
+</html>

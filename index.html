@@ -4,13 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Daily Funds — Budget & Expense Tracker</title>
-  <meta name="description" content="Track budgets, accounts and expenses without stress. Multiple budgets, categories, analytics, shared budgets, and AI-powered receipt scanning." />
+  <meta name="description" content="Track budgets, accounts and expenses without stress. Free and offline by default, with optional cloud sync, shared budgets and AI transaction input." />
   <meta property="og:title" content="Daily Funds — Budget & Expense Tracker" />
-  <meta property="og:description" content="Track budgets, accounts and expenses without stress. Simple, private, calm." />
+  <meta property="og:description" content="Track budgets, accounts and expenses without stress. Free and offline by default; cloud sync, shared budgets and AI input are optional." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://aldanchenko.github.io/daily-funds-app/" />
+  <meta property="og:image" content="https://aldanchenko.github.io/daily-funds-app/screens/en/overview.jpg" />
+  <meta name="twitter:card" content="summary" />
   <link rel="icon" href="./favicon-daily-funds.svg" type="image/svg+xml" />
 
+  <link rel="alternate" hreflang="en" href="https://aldanchenko.github.io/daily-funds-app/" />
+  <link rel="alternate" hreflang="ru" href="https://aldanchenko.github.io/daily-funds-app/ru/" />
+  <link rel="alternate" hreflang="uk" href="https://aldanchenko.github.io/daily-funds-app/uk/" />
+  <link rel="alternate" hreflang="x-default" href="https://aldanchenko.github.io/daily-funds-app/" />
   <style>
     :root {
       --primary: #3D5A80;
@@ -300,6 +306,48 @@
     }
     .btn-appstore-light:hover { transform: translateY(-1px); }
 
+    /* ── Badges ── */
+    .feat-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .feat-head h3 { margin-bottom: 0; }
+    .badge {
+      font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+      background: var(--primary-bg); color: var(--primary);
+      border: 1px solid color-mix(in srgb, var(--primary) 25%, transparent);
+      border-radius: 999px; padding: 2px 9px; white-space: nowrap;
+    }
+    .badge.free { background: #D1FAE5; border-color: #6EE7B7; color: #065F46; }
+    @media (prefers-color-scheme: dark) {
+      .badge.free { background: #064E3B; border-color: #065F46; color: #6EE7B7; }
+    }
+
+    /* ── Plans ── */
+    .plans {
+      display: grid; gap: 20px; margin-top: 44px;
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+    }
+    @media (max-width: 800px) { .plans { grid-template-columns: 1fr; } }
+    .plan-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 22px; padding: 30px 28px;
+    }
+    .plan-card.highlight { border-color: color-mix(in srgb, var(--primary) 35%, transparent); }
+    .plan-card h3 { font-size: 19px; font-weight: 800; margin-bottom: 6px; }
+    .price { font-size: 38px; font-weight: 800; letter-spacing: -0.02em; margin: 10px 0 4px; }
+    .price span { font-size: 17px; font-weight: 600; color: var(--muted); }
+    .price-note { font-size: 13px; color: var(--subtle); margin-bottom: 20px; }
+    .plan-list { list-style: none; display: grid; gap: 10px; margin-bottom: 20px; }
+    .plan-list li {
+      font-size: 15px; color: var(--muted); line-height: 1.5;
+      padding-left: 26px; position: relative;
+    }
+    .plan-list li::before {
+      content: "✓"; position: absolute; left: 0; top: 0;
+      color: var(--green); font-weight: 700;
+    }
+    .plan-foot { font-size: 13px; color: var(--subtle); line-height: 1.6; }
+    .plan-foot a { color: var(--muted); text-decoration: underline; }
+
     /* ── Footer ── */
     footer {
       border-top: 1px solid var(--border);
@@ -312,6 +360,12 @@
     footer a { color: var(--muted); }
     footer a:hover { color: var(--text); }
     .footer-links { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+
+    /* ── Language switcher ── */
+    nav .lang { display: flex; gap: 2px; margin-right: 6px; }
+    nav .lang a { padding: 6px 8px; font-size: 13px; font-weight: 600; }
+    nav .lang a[aria-current="page"] { color: var(--text); background: var(--card); }
+    @media (max-width: 420px) { .brand-name { display: none; } }
   </style>
 </head>
 <body>
@@ -321,12 +375,13 @@
   <div class="wrap header-inner">
     <a class="brand" href="#">
       <span class="brand-icon">💰</span>
-      Daily Funds
+      <span class="brand-name">Daily Funds</span>
     </a>
     <nav>
       <a href="#features" class="hide-mobile">Features</a>
-      <a href="privacy.html" class="hide-mobile">Privacy</a>
-      <a href="terms.html" class="hide-mobile">Terms</a>
+      <a href="#premium" class="hide-mobile">Premium</a>
+      <a href="support.html" class="hide-mobile">Support</a>
+      <span class="lang" role="group" aria-label="Language"><a href="index.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a><a href="ru/index.html" hreflang="ru" lang="ru" title="Русский">RU</a><a href="uk/index.html" hreflang="uk" lang="uk" title="Українська">UA</a></span>
       <a href="#download" class="nav-cta">Download</a>
     </nav>
   </div>
@@ -341,7 +396,7 @@
         Now on App Store & Google Play
       </div>
       <h1>Your finances,<br><span>finally calm.</span></h1>
-      <p class="hero-sub">Track budgets, accounts and expenses without stress. Multiple budgets, analytics, planned purchases, and shared budgets with family.</p>
+      <p class="hero-sub">Track budgets, accounts and expenses without stress. Free to use and works offline — add cloud sync, shared budgets and AI input when you want them.</p>
       <div class="hero-actions" id="download">
         <a class="btn-appstore" href="https://apps.apple.com/us/app/daily-funds-expense-tracker/id6755143656">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -351,7 +406,7 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.3.17.65.19.97.07l.1-.06 11.04-6.37-2.38-2.39-9.73 8.75zm-1.1-20.1A1.5 1.5 0 0 0 2 4.5v15a1.5 1.5 0 0 0 .08.5l.04.1 8.4-8.41v-.2L2.08 3.66zm17.53 8.23-2.4-1.38-2.66 2.66 2.66 2.66 2.42-1.4c.69-.4.69-1.53-.02-1.54zM4.15.31l-.1-.06C3.73.13 3.38.15 3.08.32L13.5 10.76l-2.38-2.37L4.15.31z"/></svg>
           Google Play
         </a>
-        <a class="btn-ghost" href="mailto:alex.d.code@icloud.com">
+        <a class="btn-ghost" href="mailto:dailyfunds.app@gmail.com">
           Contact us
         </a>
       </div>
@@ -359,12 +414,12 @@
     <div class="hero-phones">
       <div class="phone">
         <div class="phone-screen">
-          <img src="screens/screen-overview.png" alt="Daily Funds overview screen showing accounts and transactions" />
+          <img src="screens/en/overview.jpg" alt="Daily Funds overview screen showing accounts and transactions" />
         </div>
       </div>
       <div class="phone">
         <div class="phone-screen">
-          <img src="screens/screen-add.png" alt="Adding a new transaction" />
+          <img src="screens/en/add.jpg" alt="Adding a new transaction" />
         </div>
       </div>
     </div>
@@ -400,14 +455,33 @@
         <p>Plan big expenses in advance with reminders so you can save ahead of time.</p>
       </div>
       <div class="feat-card">
+        <div class="feat-icon" style="background:#DBEAFE;">📱</div>
+        <h3>Home screen widgets</h3>
+        <p>Your balance at a glance on iOS and Android, with quick actions to add a transaction.</p>
+      </div>
+      <div class="feat-card">
         <div class="feat-icon" style="background:#FFE4E6;">👥</div>
-        <h3>Shared budgets</h3>
-        <p>Sync a budget with your partner or family. Keep personal budgets fully separate.</p>
+        <div class="feat-head">
+          <h3>Shared budgets</h3>
+          <span class="badge free">Free to join</span>
+        </div>
+        <p>Run a household budget together. The owner's subscription covers everyone they invite, and personal budgets stay separate.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:#EDE9FE;">☁️</div>
+        <div class="feat-head">
+          <h3>Cloud sync</h3>
+          <span class="badge">Premium</span>
+        </div>
+        <p>Back up your budgets and open them on your other devices. Off by default — the app works fully offline.</p>
       </div>
       <div class="feat-card">
         <div class="feat-icon" style="background:#E0F2FE;">🎙️</div>
-        <h3>Voice & receipt input</h3>
-        <p>Add transactions by voice or scan a receipt — the AI extracts everything for you.</p>
+        <div class="feat-head">
+          <h3>Voice & receipt input</h3>
+          <span class="badge">Premium</span>
+        </div>
+        <p>Speak a transaction, photograph a receipt, or just type in plain words — the AI fills in the rest.</p>
       </div>
     </div>
   </section>
@@ -421,7 +495,7 @@
       <div class="showcase-phone">
         <div class="phone">
           <div class="phone-screen">
-            <img src="screens/screen-overview.png" alt="Overview screen" />
+            <img src="screens/en/overview.jpg" alt="Overview screen" />
           </div>
         </div>
       </div>
@@ -441,7 +515,7 @@
       <div class="showcase-phone">
         <div class="phone">
           <div class="phone-screen">
-            <img src="screens/screen-categories.png" alt="Budget categories screen" />
+            <img src="screens/en/budget.jpg" alt="Budget categories screen" />
           </div>
         </div>
       </div>
@@ -461,7 +535,7 @@
       <div class="showcase-phone">
         <div class="phone">
           <div class="phone-screen">
-            <img src="screens/screen-analytics.png" alt="Analytics screen with charts" />
+            <img src="screens/en/analytics.jpg" alt="Analytics screen with charts" />
           </div>
         </div>
       </div>
@@ -481,7 +555,7 @@
       <div class="showcase-phone">
         <div class="phone">
           <div class="phone-screen">
-            <img src="screens/screen-budget.png" alt="Plan budget screen" />
+            <img src="screens/en/plans.jpg" alt="Plan budget screen" />
           </div>
         </div>
       </div>
@@ -507,11 +581,55 @@
     <h2 class="section-title">Add transactions your way</h2>
     <p class="section-sub">Type, use the numpad, speak aloud, or snap a receipt. Daily Funds handles the rest.</p>
     <div class="gallery-scroll">
-      <div class="phone"><div class="phone-screen"><img src="screens/screen-add.png" alt="Add transaction form" /></div></div>
-      <div class="phone"><div class="phone-screen"><img src="screens/screen-voice.png" alt="Voice input listening" /></div></div>
-      <div class="phone"><div class="phone-screen"><img src="screens/screen-analytics.png" alt="Analytics" /></div></div>
-      <div class="phone"><div class="phone-screen"><img src="screens/screen-budget.png" alt="Budget planner" /></div></div>
-      <div class="phone"><div class="phone-screen"><img src="screens/screen-categories.png" alt="Categories" /></div></div>
+      <div class="phone"><div class="phone-screen"><img src="screens/en/add.jpg" alt="Add transaction form" /></div></div>
+      <div class="phone"><div class="phone-screen"><img src="screens/en/ai.jpg" alt="AI input turning a typed line into transactions" /></div></div>
+      <div class="phone"><div class="phone-screen"><img src="screens/en/analytics.jpg" alt="Analytics" /></div></div>
+      <div class="phone"><div class="phone-screen"><img src="screens/en/plans.jpg" alt="Budget planner" /></div></div>
+      <div class="phone"><div class="phone-screen"><img src="screens/en/budget.jpg" alt="Categories" /></div></div>
+    </div>
+  </section>
+</div>
+
+<!-- ── Premium ── -->
+<div class="wrap">
+  <section class="section" id="premium">
+    <div class="section-label">Premium</div>
+    <h2 class="section-title">Free to budget.<br>Premium when you want more.</h2>
+    <p class="section-sub">Everything needed to run a budget is free and works without an account. Premium adds the parts that need a server behind them.</p>
+
+    <div class="plans">
+      <div class="plan-card highlight">
+        <h3>Daily Funds Premium</h3>
+        <p class="price">from $3.99<span>/month</span></p>
+        <p class="price-note">Monthly and annual plans. The annual plan costs less per month; exact prices in your own currency are shown in the app before you buy.</p>
+        <ul class="plan-list">
+          <li>Cloud sync — your budgets backed up and open on every device</li>
+          <li>Voice input — speak a transaction instead of typing it</li>
+          <li>Photo scan — capture a receipt, get its items</li>
+          <li>AI text — write in plain words, the app parses them</li>
+        </ul>
+        <p class="plan-foot">
+          Sharing a budget? The owner's subscription covers everyone they invite, so collaborators join for free.
+          Subscriptions renew automatically and can be cancelled any time in the App Store or Google Play.
+          <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a>
+        </p>
+      </div>
+
+      <div class="plan-card">
+        <h3>Free, with no account</h3>
+        <p class="price">$0</p>
+        <p class="price-note">Nothing to sign up for. Data stays on your device.</p>
+        <ul class="plan-list">
+          <li>Unlimited budgets, accounts and categories</li>
+          <li>Analytics and category breakdowns</li>
+          <li>Monthly limits with overspend alerts</li>
+          <li>Planned purchases and reminders</li>
+          <li>Transfers between accounts, including across currencies</li>
+          <li>Home screen widgets</li>
+          <li>Joining a budget somebody shared with you</li>
+        </ul>
+        <p class="plan-foot">Curious what changed since last year's version? See <a href="whats-new.html">what's new</a>.</p>
+      </div>
     </div>
   </section>
 </div>
@@ -521,7 +639,7 @@
   <section class="cta-section">
     <div class="cta-box">
       <h2>Ready to take control<br>of your budget?</h2>
-      <p>Free to download. No account required. Your data stays on your device.</p>
+      <p>Free to download. Budgeting works offline with no account — cloud sync and AI input are optional Premium extras.</p>
       <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
         <a class="btn-appstore-light" href="https://apps.apple.com/us/app/daily-funds-expense-tracker/id6755143656">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
@@ -539,11 +657,14 @@
 <!-- ── Footer ── -->
 <div class="wrap">
   <footer>
-    <span>© <span id="y"></span> Daily Funds</span>
+    <span>© <span id="y"></span> Daily Funds · Made by <a href="https://alex-d-code.github.io/" target="_blank" rel="noopener">alex.d.code</a></span>
     <div class="footer-links">
-      <a href="mailto:alex.d.code@icloud.com">alex.d.code@icloud.com</a>
+      <a href="mailto:dailyfunds.app@gmail.com">dailyfunds.app@gmail.com</a>
+      <a href="support.html">Support</a>
+      <a href="whats-new.html">What's new</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
+      <a href="delete-account.html">Delete account</a>
       <a href="https://www.instagram.com/alex.d.code" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.threads.net/@alex.d.code" target="_blank" rel="noopener">Threads</a>
     </div>
