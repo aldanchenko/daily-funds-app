@@ -4,10 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Terms of Service — Daily Funds</title>
+  <link rel="alternate" hreflang="en" href="https://aldanchenko.github.io/daily-funds-app/terms.html" />
+  <link rel="alternate" hreflang="ru" href="https://aldanchenko.github.io/daily-funds-app/ru/terms.html" />
+  <link rel="alternate" hreflang="uk" href="https://aldanchenko.github.io/daily-funds-app/uk/terms.html" />
+  <link rel="alternate" hreflang="x-default" href="https://aldanchenko.github.io/daily-funds-app/terms.html" />
   <style>
-    :root { --primary: #3D5A80; --text: #1C1C1E; --muted: #6B7280; --border: #E5E7EB; }
+    :root { --primary: #3D5A80; --text: #1C1C1E; --muted: #6B7280; --border: #E5E7EB; --card: #F4F4F0; }
     @media (prefers-color-scheme: dark) {
-      :root { --text: #F2F3F5; --muted: #9CA3AF; --border: #2A2B35; }
+      :root { --text: #F2F3F5; --muted: #9CA3AF; --border: #2A2B35; --card: #22232A; }
       body { background: #0F1014; }
     }
     body {
@@ -22,73 +26,104 @@
     h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
     .meta { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
     h2 { font-size: 20px; font-weight: 700; margin: 36px 0 10px; border-top: 1px solid var(--border); padding-top: 28px; }
+    h3 { font-size: 16px; font-weight: 700; margin: 24px 0 8px; }
     p { color: var(--muted); margin-bottom: 14px; }
     ul { color: var(--muted); padding-left: 22px; margin-bottom: 14px; }
     li { margin-bottom: 6px; }
     a { color: var(--primary); }
     strong { color: var(--text); }
+    .callout { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 16px; }
+    .callout p:last-child { margin-bottom: 0; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; flex-wrap: wrap; margin-bottom: 32px; }
+    .topbar .back { margin-bottom: 0; }
+    .lang { display: flex; gap: 2px; font-size: 13px; font-weight: 600; }
+    .lang a { color: var(--muted); text-decoration: none; padding: 4px 9px; border-radius: 8px; }
+    .lang a:hover { color: var(--text); background: var(--card); }
+    .lang a[aria-current="page"] { color: var(--text); background: var(--card); }
   </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="back" href="index.html">← Back to Daily Funds</a>
+  <div class="topbar">
+    <a class="back" href="index.html">← Back to Daily Funds</a>
+    <nav class="lang" aria-label="Language"><a href="terms.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a><a href="ru/terms.html" hreflang="ru" lang="ru" title="Русский">RU</a><a href="uk/terms.html" hreflang="uk" lang="uk" title="Українська">UA</a></nav>
+  </div>
 
   <h1>Terms of Service</h1>
-  <p class="meta">Last updated: June 4, 2026 &nbsp;·&nbsp; Effective: June 4, 2026</p>
+  <p class="meta">Last updated: December 3, 2026 &nbsp;·&nbsp; Effective: December 3, 2026</p>
 
-  <p>Please read these Terms of Service ("Terms") carefully before using the Daily Funds mobile application ("the App") operated by Daily Funds ("we", "us", or "our").</p>
-  <p>By downloading or using the App, you agree to be bound by these Terms. If you do not agree, do not use the App.</p>
+  <p>These Terms govern your use of the Daily Funds mobile application ("the App"), operated by Daily Funds ("we", "us"). By downloading or using the App you agree to them. If you do not agree, do not use the App.</p>
 
-  <h2>1. Use of the App</h2>
-  <p>Daily Funds is a personal finance management app available on iOS. You may use the App for personal, non-commercial purposes in accordance with these Terms.</p>
-  <p>You agree not to:</p>
+  <h2>1. Using the App</h2>
+  <p>Daily Funds is a personal finance app available on iOS and Android. You may use it for personal, non-commercial purposes. It is a tracking tool, not accounting software and not financial advice.</p>
+  <p>You agree not to reverse-engineer or decompile the App, use it for anything unlawful, attempt to gain unauthorised access to our infrastructure or other users' data, work around usage limits, or resell or redistribute the App.</p>
+
+  <h2>2. Your account</h2>
+  <p>Budgeting works without an account. You need one only for cloud sync and for shared budgets. You can sign in with Apple, with Google, or with an email address and password; in the last case you have to confirm the address before the account becomes usable.</p>
+  <p>Keep your credentials to yourself — anyone who can sign in as you can see and change everything in your budgets. Tell us at <a href="mailto:dailyfunds.app@gmail.com">dailyfunds.app@gmail.com</a> if you think somebody else got in. You must be old enough to hold an account in your country, and at least 13 in any case.</p>
+
+  <h2>3. Daily Funds Premium</h2>
+  <p>Premium is an optional auto-renewing subscription. It unlocks:</p>
   <ul>
-    <li>Reverse-engineer, decompile, or disassemble the App;</li>
-    <li>Use the App for any unlawful purpose;</li>
-    <li>Attempt to gain unauthorized access to any part of the App's infrastructure;</li>
-    <li>Resell or redistribute the App or its content.</li>
+    <li>cloud sync — your own budgets backed up and available on your other devices;</li>
+    <li>voice input — dictate a transaction instead of typing it;</li>
+    <li>photo scan — extract transactions from a receipt;</li>
+    <li>AI text input — write a transaction in free form and let the app parse it.</li>
   </ul>
+  <p>Everything else — budgets, accounts, categories, analytics, planned purchases, reminders, and joining a budget someone shared with you — stays free.</p>
 
-  <h2>2. In-App Purchases and Subscriptions</h2>
-  <p>Daily Funds offers optional paid features ("Daily Funds Pro") through in-app purchases processed by Apple via the App Store. Prices are displayed in the App before purchase.</p>
-  <p><strong>Subscription billing:</strong> Subscriptions automatically renew unless cancelled at least 24 hours before the end of the current period. Manage or cancel your subscription in your Apple ID account settings.</p>
-  <p><strong>Refunds:</strong> All purchases are processed by Apple. Refund requests must be directed to Apple through their standard refund process.</p>
-  <p>We reserve the right to change pricing with reasonable notice. Changes will not affect existing subscription periods already paid for.</p>
+  <h3>Billing</h3>
+  <p>Subscriptions are sold and charged by <strong>Apple</strong> on iOS and by <strong>Google Play</strong> on Android. Plans and current prices are shown in the App before you buy, in your local currency. A subscription renews automatically at the end of each period unless it is cancelled at least 24 hours before the period ends.</p>
+  <p>Cancel or manage a subscription in your Apple ID subscription settings or in Google Play, depending on where you bought it. We cannot cancel it for you, and cancelling does not refund the current period — access continues until it expires.</p>
 
-  <h2>3. Cloud Sync (Optional Feature)</h2>
-  <p>Daily Funds offers optional cloud synchronization ("Sync") allowing you to share a budget with other users. By enabling Sync, you agree that:</p>
-  <ul>
-    <li>Your budget data will be stored on our cloud infrastructure (Google Firebase);</li>
-    <li>Members you invite will have access to the shared budget's transactions, categories, and balances;</li>
-    <li>You are responsible for who you invite to a shared budget;</li>
-    <li>You can disconnect from sync at any time in Settings, after which your data remains local only.</li>
-  </ul>
+  <h3>Refunds</h3>
+  <p>All payments are processed by Apple or Google, so refunds follow their processes and their discretion. Write to Apple Support or use the Google Play refund form. We can help you figure out what happened, but we cannot issue the refund ourselves.</p>
 
-  <h2>4. Your Data</h2>
-  <p>By default, all your financial data (budgets, accounts, transactions, categories) is stored locally on your device and never leaves it.</p>
-  <p>If you enable optional features such as cloud sync, your data is processed as described in our <a href="privacy.html">Privacy Policy</a>. You retain full ownership of your data at all times.</p>
+  <h3>Price changes</h3>
+  <p>Prices may change with reasonable notice. A change never affects a period you have already paid for, and where the stores require your consent to continue, they will ask you.</p>
 
-  <h2>5. Intellectual Property</h2>
-  <p>The App, including its design, code, graphics, and content, is owned by Daily Funds and protected by intellectual property laws. These Terms do not grant you any rights to our trademarks or intellectual property.</p>
+  <h2>4. Shared budgets: the owner pays</h2>
+  <p>A shared budget is paid for by the person who owns it. Their subscription covers cloud sync for everyone they invite, so collaborators do not need their own subscription to take part.</p>
+  <div class="callout">
+    <p>Two consequences worth knowing. If the owner's subscription lapses, cloud sync for that budget stops for all its members — the data each of you already has stays on your own device. And AI input is personal: it works for whoever has their own subscription, not for everyone in the budget.</p>
+  </div>
+  <p>You choose who to invite, and you are responsible for that choice: everyone in a shared budget can see its transactions, categories, accounts and balances, can change them unless you gave them view-only access, and can see the other members' names and email addresses. You can remove a member, or leave a budget yourself, at any time; access ends immediately.</p>
 
-  <h2>6. Disclaimer of Warranties</h2>
-  <p>The App is provided "as is" without warranties of any kind. We do not guarantee that the App will be error-free, uninterrupted, or that financial calculations will be accurate for tax or accounting purposes. Daily Funds is a personal tracking tool, not a financial advisory service.</p>
+  <h2>5. AI features</h2>
+  <p>Voice, photo and free-text input use automated models to guess what you meant. They are a convenience, not an authority: amounts, dates and categories can come out wrong, especially on unusual receipts or in noisy audio. <strong>Check what the app filled in before you save it.</strong> We are not liable for decisions made on unverified parsed data.</p>
+  <p>These features need an internet connection and are subject to daily limits — currently 60 text parses and 15 photo parses per account per day — which exist to keep the service affordable and to prevent abuse. The limits may be adjusted, and the features may occasionally be unavailable while the underlying services are down.</p>
 
-  <h2>7. Limitation of Liability</h2>
-  <p>To the fullest extent permitted by law, Daily Funds shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the App, including any loss of data.</p>
+  <h2>6. Your data</h2>
+  <p>Your financial data is yours. By default it lives only on your device. If you enable cloud sync or join a shared budget, it is processed as described in our <a href="privacy.html">Privacy Policy</a>.</p>
+  <p>We take care to keep synced data safe, but no service is immune to loss. Treat cloud sync as convenience, not as an archival guarantee, and keep in mind that data you delete in the App is deleted everywhere it was synced.</p>
 
-  <h2>8. Termination</h2>
-  <p>We may terminate or suspend your access to the App at any time if you violate these Terms. Upon termination, your right to use the App ceases immediately. Local data on your device remains unaffected.</p>
+  <h2>7. Deleting your account</h2>
+  <p>You can delete your account at any time in Settings → Account → Delete account. This permanently erases your profile, the budgets you own with everything inside them, your membership in other people's budgets, and your invitations. Shared budgets you own disappear for everyone you invited.</p>
+  <p><strong>Deleting your account does not cancel your subscription.</strong> Cancel it in the store where you bought it, or billing continues. Full details are on the <a href="delete-account.html">account deletion page</a>.</p>
 
-  <h2>9. Changes to These Terms</h2>
-  <p>We may update these Terms from time to time. We will notify users of significant changes via an in-app notice or by updating the "Last updated" date on this page. Continued use of the App after changes constitutes acceptance of the updated Terms.</p>
+  <h2>8. Availability and changes to the App</h2>
+  <p>We may add, change or remove features, and we may suspend parts of the service for maintenance. We try to avoid removing something you rely on, but we cannot promise that every feature will exist forever or that the service will be uninterrupted.</p>
 
-  <h2>10. Governing Law</h2>
-  <p>These Terms are governed by applicable law. Any disputes will be resolved in accordance with the laws of the jurisdiction in which the developer operates.</p>
+  <h2>9. Intellectual property</h2>
+  <p>The App — its design, code, graphics and content — belongs to Daily Funds and is protected by intellectual property laws. These Terms grant you a personal, non-transferable licence to use the App, and no rights to our trademarks.</p>
 
-  <h2>11. Contact</h2>
-  <p>If you have questions about these Terms, please contact us at:<br>
-  <a href="mailto:alex.d.code@icloud.com">alex.d.code@icloud.com</a></p>
+  <h2>10. Disclaimer of warranties</h2>
+  <p>The App is provided "as is", without warranties of any kind. We do not guarantee that it will be error-free or uninterrupted, or that its calculations are suitable for tax, accounting or legal purposes.</p>
+
+  <h2>11. Limitation of liability</h2>
+  <p>To the fullest extent permitted by law, Daily Funds is not liable for indirect, incidental, special or consequential damages arising from your use of the App, including lost data or lost profits. Nothing here limits liability that cannot be limited by law, and your statutory consumer rights are unaffected.</p>
+
+  <h2>12. Termination</h2>
+  <p>We may suspend or terminate access if you break these Terms. You can stop using the App at any time by deleting your account and removing the App. Data on your device remains yours and is unaffected.</p>
+
+  <h2>13. Changes to these Terms</h2>
+  <p>We may update these Terms. Significant changes are announced in the App or by updating the date at the top of this page. Continuing to use the App after a change means you accept it.</p>
+
+  <h2>14. Governing law</h2>
+  <p>These Terms are governed by the applicable law of the jurisdiction in which the developer operates, without prejudice to mandatory consumer protections in your country of residence.</p>
+
+  <h2>15. Contact</h2>
+  <p>Questions about these Terms? Write to <a href="mailto:dailyfunds.app@gmail.com">dailyfunds.app@gmail.com</a>.</p>
 </div>
 </body>
 </html>
