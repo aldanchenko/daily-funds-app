@@ -4,10 +4,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Privacy Policy — Daily Funds</title>
+  <link rel="alternate" hreflang="en" href="https://aldanchenko.github.io/daily-funds-app/privacy.html" />
+  <link rel="alternate" hreflang="ru" href="https://aldanchenko.github.io/daily-funds-app/ru/privacy.html" />
+  <link rel="alternate" hreflang="uk" href="https://aldanchenko.github.io/daily-funds-app/uk/privacy.html" />
+  <link rel="alternate" hreflang="x-default" href="https://aldanchenko.github.io/daily-funds-app/privacy.html" />
   <style>
-    :root { --primary: #3D5A80; --text: #1C1C1E; --muted: #6B7280; --border: #E5E7EB; }
+    :root { --primary: #3D5A80; --text: #1C1C1E; --muted: #6B7280; --border: #E5E7EB; --card: #F4F4F0; }
     @media (prefers-color-scheme: dark) {
-      :root { --text: #F2F3F5; --muted: #9CA3AF; --border: #2A2B35; }
+      :root { --text: #F2F3F5; --muted: #9CA3AF; --border: #2A2B35; --card: #22232A; }
       body { background: #0F1014; }
     }
     body {
@@ -22,75 +26,126 @@
     h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
     .meta { color: var(--muted); font-size: 14px; margin-bottom: 40px; }
     h2 { font-size: 20px; font-weight: 700; margin: 36px 0 10px; border-top: 1px solid var(--border); padding-top: 28px; }
+    h3 { font-size: 16px; font-weight: 700; margin: 24px 0 8px; }
     p { color: var(--muted); margin-bottom: 14px; }
     ul { color: var(--muted); padding-left: 22px; margin-bottom: 14px; }
     li { margin-bottom: 6px; }
     a { color: var(--primary); }
     strong { color: var(--text); }
+    .scroll { overflow-x: auto; margin-bottom: 16px; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; min-width: 460px; }
+    th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); color: var(--muted); }
+    th { color: var(--text); font-weight: 600; }
+    .callout { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 16px; }
+    .callout p:last-child { margin-bottom: 0; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px 16px; flex-wrap: wrap; margin-bottom: 32px; }
+    .topbar .back { margin-bottom: 0; }
+    .lang { display: flex; gap: 2px; font-size: 13px; font-weight: 600; }
+    .lang a { color: var(--muted); text-decoration: none; padding: 4px 9px; border-radius: 8px; }
+    .lang a:hover { color: var(--text); background: var(--card); }
+    .lang a[aria-current="page"] { color: var(--text); background: var(--card); }
   </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="back" href="index.html">← Back to Daily Funds</a>
+  <div class="topbar">
+    <a class="back" href="index.html">← Back to Daily Funds</a>
+    <nav class="lang" aria-label="Language"><a href="privacy.html" hreflang="en" lang="en" title="English" aria-current="page">EN</a><a href="ru/privacy.html" hreflang="ru" lang="ru" title="Русский">RU</a><a href="uk/privacy.html" hreflang="uk" lang="uk" title="Українська">UA</a></nav>
+  </div>
 
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: June 4, 2026</p>
+  <p class="meta">Last updated: December 6, 2026</p>
 
-  <p>Daily Funds is a personal budgeting app designed to help you track your money. Your privacy is important to us. This policy explains what data we collect, how we use it, and your choices.</p>
+  <p>Daily Funds is a personal budgeting app for iOS and Android. This policy explains what data the app handles, what leaves your device and when, who else can see it, and how to get it deleted.</p>
+
+  <div class="callout">
+    <p>The short version: budgeting works fully offline and stays on your device. Data leaves your device only if you sign in and turn on cloud sync, join a budget somebody shared with you, or use one of the AI input features. Each of those is optional and none of them is on by default.</p>
+  </div>
 
   <h2>1. Data stored on your device</h2>
-  <p>By default, all financial data — budgets, accounts, categories, transactions, and statistics — is stored <strong>only on your device</strong> and never transmitted to external servers. No account or sign-in is required to use the core features of the App.</p>
+  <p>Your budgets, accounts, categories, transactions, planned purchases and statistics are stored <strong>on your device</strong>. You can use the app this way indefinitely: no account, no sign-in, nothing transmitted anywhere.</p>
 
-  <h2>2. Optional cloud sync</h2>
-  <p>If you choose to enable the Sync feature (to share a budget with family or to sync across devices), your data is stored in <strong>Google Firebase</strong> (Firestore). This includes budget names, accounts, categories, and transactions you add while sync is enabled.</p>
+  <h2>2. Account and sign-in</h2>
+  <p>An account is needed for two things only: syncing your own budgets across devices, and joining a budget somebody shared with you. You can sign in three ways:</p>
   <ul>
-    <li>Sync requires signing in with Apple or Google.</li>
-    <li>Only the shared budget is stored in the cloud. Personal budgets without sync remain local only.</li>
-    <li>You can disable sync at any time in Settings → Account. After disabling, no new data is sent to the cloud.</li>
-    <li>To request deletion of your cloud data, contact us at <a href="mailto:alex.d.code@icloud.com">alex.d.code@icloud.com</a>.</li>
+    <li>Sign in with Apple;</li>
+    <li>Sign in with Google;</li>
+    <li>Email address and password, with a verification link sent to that address.</li>
   </ul>
-  <p>Firebase is operated by Google LLC. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a> for details.</p>
+  <p>We store your user identifier, your email address and, if your sign-in provider supplies one, your display name. Authentication is handled by <strong>Firebase Authentication</strong> (Google LLC). Passwords are never visible to us — they are handled entirely by Firebase.</p>
 
-  <h2>3. In-app purchases</h2>
-  <p>Daily Funds offers optional paid features processed by <strong>Apple App Store</strong> and managed via <strong>RevenueCat</strong>. RevenueCat receives anonymized purchase data (subscription status, device identifier) to manage entitlements. No financial data from your budgets is shared with RevenueCat.</p>
-  <p>See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's Privacy Policy</a> for details.</p>
+  <h2>3. Cloud sync and shared budgets</h2>
+  <p>Cloud sync uploads your budgets, accounts, categories, transactions and planned purchases to <strong>Google Firestore</strong>, so they can be restored on another device or shared with other people. It becomes available in two situations: when you have an active Premium subscription, or when you join a budget that somebody else shared with you.</p>
 
-  <h2>4. AI-powered transaction input (optional)</h2>
-  <p>If you use the receipt scanning or voice input features, your image or voice audio is sent to a <strong>Google Cloud Function</strong> for processing. The data is used only to extract transaction details and is not stored or used for any other purpose. These features require an active internet connection and are entirely optional.</p>
+  <h3>Who can see a shared budget</h3>
+  <p>Everyone invited to a shared budget can see everything inside it: its transactions with their notes and amounts, its categories, its accounts and its balances. Whether they can also change anything is up to you — an invitation grants either editing or view-only access, and the owner can switch a member between the two at any time. Members also see the display name and email address of the other members, because that is how you tell each other apart. Budgets you do not share stay yours alone.</p>
+  <p>You decide who gets in. An invitation is a one-time code that you create in the app and pass on yourself; it expires after a day, a week or a month, and you can revoke it before it is used. Removing a member, or leaving a budget yourself, revokes access on the server immediately.</p>
 
-  <h2>5. Device permissions</h2>
+  <h3>Turning it off</h3>
+  <p>You can disable sync at any time in Settings → Account. After that nothing new is sent to the cloud, and the copy already there can be removed by deleting your account (see section 9).</p>
+
+  <h2>4. Subscriptions and payments</h2>
+  <p>Daily Funds Premium is sold as an auto-renewing subscription through the <strong>Apple App Store</strong> and <strong>Google Play</strong>. Payment details are handled entirely by Apple or Google — we never see your card, and no payment information ever reaches us.</p>
+  <p>Subscription status is managed by <strong>RevenueCat</strong>, which receives the identifier of your Daily Funds account (before you sign in, an anonymous identifier for your app installation) and the purchase state that goes with it. It does not receive your email address or anything from your budgets. We store a copy of your subscription status (active or not, and the plan you are on) alongside your account, because the server has to know whether to accept your synced data.</p>
+  <p>See <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat's privacy policy</a> for their side of this.</p>
+
+  <h2>5. AI transaction input</h2>
+  <p>Premium includes three ways of adding a transaction without filling in the form: free-form text, voice and a photo of a receipt. They work differently, and the difference matters for your privacy:</p>
   <ul>
-    <li><strong>Camera:</strong> Used only when you choose to scan a receipt. Photos are processed for transaction extraction and not stored.</li>
-    <li><strong>Photo Library:</strong> Used only when you choose to select a receipt image. Images are processed for transaction extraction and not stored.</li>
-    <li><strong>Microphone / Speech Recognition:</strong> Used only when you use the voice input feature. Audio is processed by Apple's Speech Recognition and sent to our Cloud Function for transaction parsing. Not stored.</li>
-    <li><strong>Location (approximate, one-time):</strong> Used only during initial onboarding to suggest a default currency. Location is not stored or transmitted.</li>
-    <li><strong>Notifications:</strong> Used for budget reminders and planned purchase alerts. Can be disabled at any time in system settings.</li>
+    <li><strong>Voice</strong> is transcribed by the speech recognition built into iOS or Android. Depending on your device and language, that happens on the device itself or on Apple's or Google's servers, under their privacy terms. The audio is never sent to us. What we receive is the resulting text.</li>
+    <li><strong>Free-form text</strong> and <strong>receipt photos</strong> are sent to our server (Google Cloud Functions) and from there to <strong>Google's Gemini API</strong>, which extracts the amount, date, note and category.</li>
   </ul>
+  <p>Along with the text or image we send the list of your category names, so the model can match a purchase to a category you actually use, and your language, so the result comes back readable. We do not send your balances, your account names or your transaction history.</p>
+  <p>Before you use the AI input for the first time, the app asks for your permission. The dialog says that your data goes to an external AI service (this is Google Gemini) and what exactly is sent, and links to this policy. Until you tap <strong>Allow</strong>, nothing is sent to our server or to Gemini. <strong>Not now</strong> sends nothing, and the app asks again next time. The permission is remembered only on the device where you gave it, so on a new phone the app asks again. You can withdraw it at any time in <strong>Settings → General → AI input</strong>. After that nothing is sent until you allow it again. Transactions already created stay as they are.</p>
+  <p>Receipt images are processed in memory and are <strong>not stored</strong> — not by us, not in the app's cloud storage. The resulting transaction is stored only where your other transactions are stored: on your device, and in the cloud if sync is on.</p>
+  <p>To keep costs and abuse under control, each account is limited to 60 text parses and 15 photo parses per day. Keeping that limit means counting your requests, so we store a per-day counter tied to your account. It contains numbers, not content, and it is deleted with your account.</p>
 
-  <h2>6. Analytics and crash reporting</h2>
-  <p>The App uses <strong>Firebase Analytics</strong> to collect anonymized usage statistics (screen views, feature usage frequency). No personally identifiable information or financial data is included in these events. This helps us improve the App.</p>
-  <p>If the App crashes, an anonymized crash report may be sent via <strong>Firebase Crashlytics</strong>. These reports contain technical information (device model, iOS version, stack trace) but no financial data.</p>
-
-  <h2>7. Third-party services summary</h2>
+  <h2>6. Device permissions</h2>
   <ul>
-    <li><strong>Google Firebase</strong> — Cloud sync (optional), analytics, crash reporting</li>
-    <li><strong>RevenueCat</strong> — In-app purchase management</li>
-    <li><strong>Apple App Store</strong> — App distribution, payment processing</li>
-    <li><strong>Apple Speech Recognition</strong> — Voice input (optional)</li>
+    <li><strong>Camera</strong> — only when you choose to photograph a receipt.</li>
+    <li><strong>Photo library</strong> — only when you pick an existing image of a receipt.</li>
+    <li><strong>Microphone and speech recognition</strong> — only while you are dictating a transaction.</li>
+    <li><strong>Location (approximate, only if you ask)</strong> — used solely to suggest a currency, and only when you tap “Detect from my location” while setting one. The coordinates are rounded to roughly ten kilometres before they are turned into a country name by your phone's geocoding service (on Android that service is Google's). We neither store your location nor send it to our own servers.</li>
+    <li><strong>Notifications</strong> — for budget reminders and planned-purchase alerts. Can be turned off in system settings at any time.</li>
   </ul>
 
-  <h2>8. Children's privacy</h2>
-  <p>Daily Funds is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+  <h2>7. Analytics, crash reporting and abuse protection</h2>
+  <p><strong>Firebase Analytics</strong> collects anonymised usage statistics — which screens are opened, which features are used, how often. These events carry no financial data and nothing that identifies you personally. Google also works out a rough location, country and city, from the IP address the statistics arrive from; your device's location services are not used for this.</p>
+  <p><strong>Firebase Crashlytics</strong> sends a report when the app crashes: device model, operating system version and the technical stack trace. No budget data is included.</p>
+  <p><strong>Firebase App Check</strong> verifies that requests to our server come from a genuine copy of the app (App Attest on iOS, Play Integrity on Android) rather than from a script. It checks the app, not you.</p>
 
-  <h2>9. Data retention and deletion</h2>
-  <p>Local data remains on your device until you delete the App. Cloud sync data is retained until you request deletion. To delete your cloud data, contact us at <a href="mailto:alex.d.code@icloud.com">alex.d.code@icloud.com</a> and we will remove it within 30 days.</p>
+  <h2>8. Where your data is stored</h2>
+  <p>Data the app keeps in the cloud is stored in Google's data centres in the <strong>United States</strong>, and our server runs there too. RevenueCat, a separate company in the United States, also keeps your subscription status in its own systems (section 4). If you use the app from outside the United States, your data is transferred there for processing. AI parsing is performed by Google's Gemini API under Google's terms for paid API access.</p>
+  <p>Transfers from the European Economic Area, the United Kingdom and Switzerland rest on Google LLC's certification under the EU–U.S. Data Privacy Framework, its UK Extension and the Swiss–U.S. Data Privacy Framework, and, for RevenueCat, on the European Commission's Standard Contractual Clauses, which are part of its data processing terms.</p>
+  <div class="scroll">
+    <table>
+      <tr><th>Service</th><th>What it handles</th></tr>
+      <tr><td>Firebase Authentication</td><td>Sign-in, email verification</td></tr>
+      <tr><td>Google Firestore</td><td>Cloud sync and shared budgets</td></tr>
+      <tr><td>Google Cloud Functions</td><td>AI parsing, subscription checks, account deletion</td></tr>
+      <tr><td>Google Gemini API</td><td>Extracting transactions from text and receipt photos</td></tr>
+      <tr><td>Firebase Analytics, Crashlytics, App Check</td><td>Usage statistics, crash reports, abuse protection</td></tr>
+      <tr><td>RevenueCat</td><td>Subscription status</td></tr>
+      <tr><td>Apple App Store, Google Play</td><td>Distribution and payments</td></tr>
+    </table>
+  </div>
 
-  <h2>10. Changes to this Policy</h2>
-  <p>When this policy changes, we update the "Last updated" date. Significant changes will be communicated via an in-app notice.</p>
+  <h2>9. Deleting your data</h2>
+  <p>You can delete your account from inside the app: <strong>Settings → Account → Delete account</strong>. It asks you to type DELETE, and then permanently erases your profile, the budgets you own together with all their transactions, categories, accounts and members, your membership in other people's budgets, invitations you sent and invitations addressed to you, your AI usage counters, and finally the account itself. If you signed in with Apple, the app also asks Apple to revoke Daily Funds' access to your Apple ID.</p>
+  <p>Two things worth knowing before you press it: shared budgets that <em>you own</em> are deleted for everyone you invited, and deleting the account does not cancel your subscription — that has to be cancelled in your App Store or Google Play subscription settings, or billing continues.</p>
+  <p>The full procedure, including what to do if you no longer have the app installed, is on the <a href="delete-account.html">account deletion page</a>. Data on your device is removed when you delete the app. On our side a deletion is final. The database also keeps encrypted backups so it can be recovered after a failure: a daily backup and point-in-time recovery, each kept for 7 days. Deleted data can therefore remain in those backups for up to 7 days, after which it expires automatically. Backups are used only to recover from a failure.</p>
 
-  <h2>11. Contact</h2>
-  <p>Questions about this Privacy Policy? Contact us at:<br>
-  <a href="mailto:alex.d.code@icloud.com">alex.d.code@icloud.com</a></p>
+  <h2>10. Your rights</h2>
+  <p>Depending on where you live, you may have the right to access the data we hold about you, to correct it, to have it deleted, to object to certain processing, or to receive a copy in a portable form. Deletion is available immediately in the app, as described above. If you allowed the AI input to send data to Google Gemini, you can withdraw that permission at any time in <strong>Settings → General → AI input</strong> (section 5). For anything else write to <a href="mailto:dailyfunds.app@gmail.com">dailyfunds.app@gmail.com</a> from the address your account uses, and we will respond within 30 days.</p>
+
+  <h2>11. Children's privacy</h2>
+  <p>Daily Funds is not directed at children under 13, or under the minimum age required in your country, and we do not knowingly collect their personal information.</p>
+
+  <h2>12. Changes to this policy</h2>
+  <p>When this policy changes we update the date at the top of the page, and significant changes are announced inside the app.</p>
+
+  <h2>13. Contact</h2>
+  <p>Questions about this policy? Write to <a href="mailto:dailyfunds.app@gmail.com">dailyfunds.app@gmail.com</a>.</p>
 </div>
 </body>
 </html>
